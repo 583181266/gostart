@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="RemoteTargetsManager">
+    <option name="projectDefaultTargetUuid" value="48914640-f591-4aab-b8bd-693f10452a7b" />
+    <targets>
+      <target name="go@192.227.184.117:22" type="ssh/sftp" uuid="48914640-f591-4aab-b8bd-693f10452a7b">
+        <config>
+          <option name="projectRootOnTarget" value="/home/go/gostart" />
+          <option name="serverName" value="go@192.227.184.117:22 password" />
+        </config>
+        <ContributedStateBase type="GoLanguageRuntime">
+          <config>
+            <option name="goPath" value="/home/yisuo/GoPath" />
+            <option name="goRoot" value="/usr/bin/go" />
+            <option name="goVersion" value="go1.18.1 linux/amd64" />
+          </config>
+        </ContributedStateBase>
+        <ContributedStateBase type="GoLanguageRuntime">
+          <config />
+        </ContributedStateBase>
+      </target>
+    </targets>
+  </component>
+</project>
