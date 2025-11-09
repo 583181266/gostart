@@ -32,7 +32,7 @@ func main() {
 	}
 	cli = c
 
-	hz := server.New(server.WithHostPorts("192.227.184.117:8888"))
+	hz := server.New(server.WithHostPorts("0.0.0.0:8888"))
 
 	hz.POST("/api/callback", Handler)
 	hz.GET("/ping", func(ctx context.Context, c *app.RequestContext) {
