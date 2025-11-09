@@ -11,8 +11,11 @@ type BotCallBackServiceImpl struct{}
 // CallBack implements the BotCallBackServiceImpl interface.
 func (s *BotCallBackServiceImpl) CallBack(ctx context.Context, req *bot.BotCallBackRequest) (resp *bot.BotCallBackResponse, err error) {
 	// TODO: Your code here...
-	resp = &bot.BotCallBackResponse{
-		Challenge: req.Challenge,
+	if req.Type == "url_verification" {
+		resp = &bot.BotCallBackResponse{
+			Challenge: req.Challenge,
+		}
 	}
+
 	return
 }
